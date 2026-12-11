@@ -1,6 +1,6 @@
 {
   "name": "express-ipfilter",
-  "version": "1.4.0",
+  "version": "1.4.0-lineaje-01",
   "description": "A light-weight IP address based filtering system",
   "keywords": [
     "express",
@@ -10,8 +10,17 @@
     "ipfilter",
     "middleware"
   ],
-  "repository": "https://github.com/jetersen/express-ipfilter",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lineaje-labs-gos/jetersen-express-ipfilter"
+  },
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "author": "jetersen",
   "main": "index.js",
   "types": "index.d.ts",
